@@ -1,0 +1,15 @@
+Dec 4th, 2024
+execution: 
+ - 'python3 simulation.py' to run the simulation(intervals specified by dtheta, dphi, dv on range np.linspace(start, end, interval))
+ - theta, phi, v values are extracted to data.txt file
+ - copy the list and paste it to 'points' inside 3d.py
+ - 'python3 3d.py' to get a 3D plotted model
+ - if the trajectory of data values are needed copy and paste the data to 'data' in trajectory.py
+ - 'python3 3d.py' to get the trajectories plotted
+ - copy the data and paste it to 'points' inside iteration.py to find the maximum # of points that can be included in the uncertainty specified
+ - data can be manipulated to obtain statistically meaningful results.
+ - good luck.
+
+**current code only shows trajectories that goes in the hoop**
+
+2024.12.04 MADE IN CNSA
